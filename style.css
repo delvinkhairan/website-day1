@@ -1,0 +1,33 @@
+*, html {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: burlywood;
+    color: #333;
+    margin: 0;
+    padding: 15px;
+
+}
+
+.image {
+    display: flex;
+    text-align: left    ;
+    margin-bottom: 20px;
+}
+
+.nama_saya {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.aboutMe {
+    height: 10;
+
+}
+
